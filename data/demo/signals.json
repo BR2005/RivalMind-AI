@@ -1,0 +1,338 @@
+{
+ "CyberNova": [
+  [
+   "01-07",
+   "hire",
+   "Careers",
+   "Hiring AI security engineers for enterprise assessments"
+  ],
+  [
+   "01-19",
+   "research",
+   "Research",
+   "New benchmark measures prompt injection detection"
+  ],
+  [
+   "02-03",
+   "update",
+   "Changelog",
+   "Adds PDF exports for security audits"
+  ],
+  [
+   "02-12",
+   "no",
+   "Newsroom",
+   "Enterprise AI scanner will not launch in February"
+  ],
+  [
+   "02-21",
+   "campaign",
+   "LinkedIn",
+   "Announces a secure AI workshop for engineering leads"
+  ],
+  [
+   "02-25",
+   "partner",
+   "Newsroom",
+   "Partners with an Indian cloud distributor"
+  ],
+  [
+   "03-09",
+   "hire",
+   "Careers",
+   "Opens two more enterprise AI security roles"
+  ],
+  [
+   "03-18",
+   "research",
+   "Research",
+   "Releases a study on model evaluation bias"
+  ],
+  [
+   "04-02",
+   "update",
+   "Changelog",
+   "Adds Slack notifications to audit workflows"
+  ],
+  [
+   "04-10",
+   "beta",
+   "Documentation",
+   "Enterprise AI scanner enters private beta"
+  ],
+  [
+   "04-16",
+   "partner",
+   "Newsroom",
+   "Expands its managed service provider network"
+  ],
+  [
+   "04-20",
+   "tech",
+   "GitHub",
+   "Publishes a Python client for the assessment API"
+  ],
+  [
+   "04-25",
+   "campaign",
+   "YouTube",
+   "Demonstrates AI risk reports for security teams"
+  ],
+  [
+   "05-08",
+   "price",
+   "Pricing",
+   "Previews enterprise pricing with annual contracts"
+  ],
+  [
+   "05-14",
+   "research",
+   "Research",
+   "Compares AI agent assessment methods"
+  ],
+  [
+   "05-26",
+   "campaign",
+   "LinkedIn",
+   "Invites security leaders to a June webinar"
+  ],
+  [
+   "06-01",
+   "update",
+   "Changelog",
+   "Introduces role-based access controls"
+  ],
+  [
+   "06-05",
+   "market",
+   "Newsroom",
+   "Opens a customer success office in Bengaluru"
+  ],
+  [
+   "06-11",
+   "partner",
+   "Newsroom",
+   "Signs a distribution agreement with Orbit IT"
+  ],
+  [
+   "06-13",
+   "tech",
+   "GitHub",
+   "Adds a connector for cloud identity providers"
+  ],
+  [
+   "06-18",
+   "campaign",
+   "LinkedIn",
+   "Shares new audit templates for SMEs"
+  ],
+  [
+   "06-22",
+   "yes",
+   "Newsroom",
+   "Launches the enterprise AI scanner for public purchase"
+  ]
+ ],
+ "VelaGate": [
+  [
+   "01-04",
+   "hire",
+   "Careers",
+   "Seeks an enterprise account executive"
+  ],
+  [
+   "01-11",
+   "partner",
+   "Newsroom",
+   "Signs a reseller agreement for APAC"
+  ],
+  [
+   "01-16",
+   "tech",
+   "GitHub",
+   "Adds OAuth support to its SDK"
+  ],
+  [
+   "02-14",
+   "no",
+   "Newsroom",
+   "Rules out a February enterprise release"
+  ],
+  [
+   "03-02",
+   "campaign",
+   "LinkedIn",
+   "Promotes passwordless authentication for SMEs"
+  ],
+  [
+   "03-12",
+   "hire",
+   "Careers",
+   "Lists two new enterprise sales roles"
+  ],
+  [
+   "03-19",
+   "update",
+   "Changelog",
+   "Adds team-level access reports"
+  ],
+  [
+   "03-26",
+   "research",
+   "Blog",
+   "Studies identity fraud in small teams"
+  ],
+  [
+   "04-20",
+   "beta",
+   "Documentation",
+   "Single sign-on enters a private beta"
+  ],
+  [
+   "04-24",
+   "partner",
+   "Newsroom",
+   "Partners with a compliance consultancy"
+  ],
+  [
+   "05-05",
+   "market",
+   "Newsroom",
+   "Expands onboarding support to India"
+  ],
+  [
+   "05-12",
+   "campaign",
+   "YouTube",
+   "Teases account recovery improvements"
+  ],
+  [
+   "05-18",
+   "price",
+   "Pricing",
+   "Enterprise tier listed as coming soon"
+  ],
+  [
+   "05-26",
+   "tech",
+   "GitHub",
+   "Extends the authentication library"
+  ],
+  [
+   "05-30",
+   "update",
+   "Changelog",
+   "Updates its administrator console"
+  ],
+  [
+   "06-04",
+   "yes",
+   "Blog",
+   "Enterprise identity plan opens for purchase"
+  ],
+  [
+   "06-17",
+   "campaign",
+   "LinkedIn",
+   "Offers enterprise migration workshops"
+  ],
+  [
+   "06-24",
+   "update",
+   "Changelog",
+   "Ships an access review dashboard"
+  ]
+ ],
+ "QuillPeak": [
+  [
+   "01-08",
+   "campaign",
+   "Blog",
+   "Repositions the homepage for IT buyers"
+  ],
+  [
+   "02-09",
+   "beta",
+   "Changelog",
+   "Audit log preview opens to selected enterprise teams"
+  ],
+  [
+   "02-19",
+   "research",
+   "Blog",
+   "Publishes compliance automation findings"
+  ],
+  [
+   "03-04",
+   "price",
+   "Pricing",
+   "Enterprise plan added to pricing preview"
+  ],
+  [
+   "03-27",
+   "tech",
+   "GitHub",
+   "Adds an open-source integration for audit logs"
+  ],
+  [
+   "04-08",
+   "market",
+   "Newsroom",
+   "Adds support for regional billing"
+  ],
+  [
+   "04-14",
+   "no",
+   "Newsroom",
+   "Enterprise launch postponed beyond April"
+  ],
+  [
+   "04-18",
+   "partner",
+   "Blog",
+   "Announces a managed services partner"
+  ],
+  [
+   "04-22",
+   "update",
+   "Changelog",
+   "Improves compliance report templates"
+  ],
+  [
+   "05-09",
+   "hire",
+   "Careers",
+   "Enterprise onboarding position opens"
+  ],
+  [
+   "05-26",
+   "research",
+   "Blog",
+   "Studies audit readiness among startups"
+  ],
+  [
+   "06-03",
+   "campaign",
+   "Instagram",
+   "Targets small teams in its summer campaign"
+  ],
+  [
+   "06-08",
+   "partner",
+   "Blog",
+   "Adds a channel for startup accelerators"
+  ],
+  [
+   "06-16",
+   "beta",
+   "Documentation",
+   "Opens an enterprise compliance dashboard beta"
+  ],
+  [
+   "06-26",
+   "price",
+   "Pricing",
+   "Previews a usage-based enterprise plan"
+  ]
+ ]
+}

@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RivalMind • Strategy watch</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#1b2036;font:15px/1.48 'Segoe UI',Arial,sans-serif}button,select,input{font:inherit;color:inherit;background:white;border:1px solid #dfe2ec;border-radius:9px;padding:9px 14px;cursor:pointer}button:hover{border-color:#745aea;background:#f1eeff}button:disabled{opacity:.45;cursor:default}button:focus-visible{outline:3px solid #f6ac48}button{font-weight:600;font-size:14px}nav{background:white;border-bottom:1px solid #e3e5ee}.row,nav>div,.brand,.tabs,.steps,.ev{display:flex;align-items:center;gap:12px}.row,nav>div{justify-content:space-between;flex-wrap:wrap}main,nav>div{max-width:1230px;width:94%;margin:auto}nav>div{height:72px}.brand{font-weight:750;font-size:23px;letter-spacing:-1px}.logo{background:#6447e8;border-radius:10px;padding:6px}.tabs{gap:4px}.tabs button{background:none;border:none;color:#666d82;padding:10px 16px}.tabs .on,.on{color:#5937d3;background:#f0edff;border-color:#d4c9ff}small,.muted{color:#697289}small{font-size:13px}main{padding:25px 0}.primary{background:#6043db;color:white;border-color:#6043db}.primary:hover{background:#5134c7}.k{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}h1,h2,h3,p{margin:0}h1{font-size:32px;letter-spacing:-1.1px}h2{font-size:19px;letter-spacing:-.4px}h3{font-size:16px}p{margin-top:6px}.steps{margin:19px 0;gap:8px}.steps button{flex:1;padding:11px 4px}.steps .active{background:#252740;color:white;border-color:#252740}.steps .prev{color:#6247cd;background:#efecfc;border-color:#dfd8fc}.steps button:last-child{flex:1.45}.hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#19193c 15%,#312873 80%,#483a96);border-radius:18px;padding:25px 30px;color:white}.hero p{color:#dcdaf8;max-width:720px;font-size:16px}.hero h2{font-size:clamp(25px,2.5vw,36px);letter-spacing:-1px;line-height:1.18;margin:17px 0 10px}.hero .k{color:#c4bdfa}.pill{display:inline-block;border-radius:6px;padding:5px 10px;font-size:12px;font-weight:700;background:#e3f9ed;color:#10644d}.hero .pill{background:#c6f5de;color:#133c35}.hero footer{margin-top:21px;color:#ebeafd;font-size:14px}.orbit{position:absolute;right:-10px;top:0;height:100%;width:34%;z-index:-1}.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:18px;margin-top:18px}section,dialog{background:white;border:1px solid #e2e4ed;border-radius:16px;padding:21px 24px;box-shadow:0 3px 8px #19193e04}.ev{padding:14px 0;border-top:1px solid #ebedf3;gap:14px}.ev:first-child{margin-top:14px}.ev:last-child{padding-bottom:0}.ev b{font-size:15px}.ev small{display:block}.symbol{min-width:37px;height:37px;background:#f0edff;color:#6348db;display:grid;place-items:center;border-radius:10px;font-size:19px;font-weight:700}.date{margin-left:auto;white-space:nowrap}.advice{border-left:3px solid #7155ea;background:#f6f4ff;border-radius:0 9px 9px 0;padding:13px 16px;margin:15px 0}.advice .k{color:#5c42c5}#lesson{font-size:14px;color:#575d75}.under{margin:18px 0}.under button{background:none;border:none;color:#6043db;padding:0}.extra{margin-top:16px}dialog{width:min(460px,96%);color:inherit}dialog::backdrop{background:#12112b77}label{display:block;margin:13px 0;font-weight:600}label>*{display:block;width:100%;margin-top:5px;font-weight:400}input{cursor:text}.tog{display:flex;align-items:center;gap:8px}.tog input{accent-color:#6547da;width:18px;height:18px;margin:0;cursor:pointer}#ai{white-space:pre-wrap;overflow-wrap:anywhere}#intro{font-size:13px}#history section{margin-top:14px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.orbit{opacity:.3}nav>div{height:auto;padding:12px 0}.steps{gap:4px}.steps button{font-size:12px}.hero{padding:21px}.hero p{font-size:15px}.tabs button{padding:8px}.brand{font-size:19px}section{padding:17px}.steps button:last-child{flex:1.25}main{padding-top:15px}}
+</style>
+<nav><div><div class="brand"><svg class="logo" width="36" height="36" viewBox="0 0 24 24"><path d="M3 19V5h9a5 5 0 010 10H9m4-1 7 6M8 10h5" stroke="white" stroke-width="2.8" stroke-linecap="round" fill="none"/></svg>RivalMind</div><div class="tabs"><button class="on" id="watch">Strategy watch</button><button id="journal">Forecast log</button></div><small id="mode">● &nbsp; Offline replay</small></div></nav>
+<main>
+<div class="row"><div><div class="k muted">I² Tech Solutions &nbsp; / &nbsp; Competitive intelligence</div><h1 id="heading">Strategy watch</h1></div><div class="row"><select aria-label="Competitor" id="company"><option>VelaGate</option><option>QuillPeak</option></select><button id="add">+ Add signal</button></div></div>
+<div id="steps" class="steps"></div>
+<div id="home"><div class="hero" aria-live="polite">
+<svg class="orbit" viewBox="0 0 350 230" aria-hidden="true"><g fill="none" stroke="#a998ff" stroke-opacity=".42" id="rings"></g><path d="M65 163L134 130 181 163 263 70 302 90" fill="none" stroke="#a4fbdc" stroke-width="2.5"/><g fill="#a4fbdc"><circle cx="65" cy="163" r="4"/><circle cx="134" cy="130" r="5"/><circle cx="181" cy="163" r="5"/><circle cx="263" cy="70" r="6"/><circle cx="302" cy="90" r="4"/></g></svg>
+<div class="brand"><span class="k" id="asof"></span><span class="pill" id="status"></span></div>
+<h2 id="title"></h2><p id="reason"></p><footer id="basis"></footer></div>
+<div class="grid"><section><div class="row"><h2>Evidence timeline</h2><label class="tog" style="margin:0;font-size:13px"><input type="checkbox" checked id="memory">Use prior months</label></div><div id="feed"></div></section>
+<div><section><div class="row"><h2>Founder brief</h2><select id="lens" aria-label="Business priority" style="font-size:13px;padding:5px 7px"><option>Product</option><option>Sales</option></select></div><div class="advice"><div class="k">Recommended action</div><p id="action"></p></div><h3>What changed our view?</h3><p id="lesson"></p></section>
+<section class="extra" id="remote" hidden><button id="reflect" class="primary">Recall with Hindsight</button><p id="ai"></p></section></div></div></div>
+<div id="history" hidden></div>
+<div class="row under"><small id="intro">Fictional competitors · Synthetic evidence · Rule-based forecasts</small><button id="export">Export review ↓</button></div>
+<small id="storage"></small>
+</main>
+<dialog id="modal"><form id="form"><h2>Add a scenario signal</h2><p class="muted" id="where"></p><label>Evidence type<select id="kind"></select></label><label>Observation<input id="note" required maxlength="170" placeholder="What did the company publish?"></label><label>Source label<input id="src" required maxlength="90" placeholder="e.g. Pricing page, 12 March"></label><small>Stored locally. Edits replay the scenario from this month. Use synthetic information only.</small><div class="row extra"><button type="button" id="cancel">Cancel</button><button class="primary">Save signal</button></div></form></dialog>
+<script>
+const $=id=>document.getElementById(id),put=(id,s)=>$(id).textContent=s;
+const months='Jan Feb Mar Apr May Jun'.split(' ');
+const types={hire:['Hiring','H'],beta:['Product beta','◇'],price:['Pricing preview','₹'],copy:['Messaging','M'],no:['Launch ruled out','×'],yes:['Public launch','✓']};
+const seed=[
+[['hire','Enterprise account executive opening','Careers'],['no','Company rules out a February release','Founder Q&A'],['hire','Two new enterprise sales roles','Careers'],['beta','Single sign-on enters private beta','Release notes'],['price','Enterprise tier appears as “Coming soon”','Pricing page'],['yes','Enterprise plan opens for purchase','Launch announcement']],
+[['copy','Homepage now targets IT teams','Website'],['beta','Audit log preview for selected teams','Changelog'],['price','Enterprise plan added to pricing preview','Pricing page'],['no','Enterprise launch postponed beyond April','Customer update'],['hire','Enterprise onboarding role opens','Careers'],['copy','New campaign targets small teams','Company blog']]
+].map(rows=>rows.map(([kind,text,source],m)=>({m,kind,text,source})));
+let db={};try{db=JSON.parse(localStorage.getItem('rivalmind-v1')||'{}')}catch{}
+let m=db.m??0,i=db.i??0,custom=db.custom||[[],[]],log=false,revision=0;
+$('company').selectedIndex=i;$('lens').selectedIndex=db.lens||0;
+const company=()=>$('company').value;
+for(let j=0;j<14;j++)$('rings').insertAdjacentHTML('beforeend','<ellipse cx="209" cy="116" rx="'+(50+j*9)+'" ry="'+(24+j*7)+'" transform="rotate(-35 209 116)"/>');
+for(let k in types)$('kind').add(new Option(types[k][0],k));
+function evaluate(events,end,withMemory=true){
+ const records=[];let pending=null,strict=false,seen=[],current;
+ for(let t=withMemory?0:end;t<=end;t++){
+  const now=events.filter(e=>e.m===t);
+  seen.push(...now);
+  const has=k=>now.some(e=>e.kind===k);
+  if(has('yes')&&has('no')){if(pending)pending.result='Unresolved';pending=null;current='conflict';continue}
+  if(pending){
+   pending.result=has('yes')?'Confirmed':has('no')?'Incorrect':'Unresolved';
+   if(pending.result==='Incorrect')strict=true;
+   pending=null;
+  }
+  const recent=[...new Set(seen.filter(e=>e.m>=t-2&&['hire','beta','price'].includes(e.kind)).map(e=>e.kind))];
+  const enough=strict?recent.length>=2&&recent.some(k=>k!=='hire'):recent.length>0;
+  current=has('yes')?'launched':has('no')?'delay':'watch';
+  if(current==='watch'&&enough&&now.some(e=>['hire','beta','price'].includes(e.kind))){
+   current='forecast';pending={issued:t,due:t+1,signals:recent.slice(),result:'Pending'};records.push(pending);
+  }
+ }
+ return {state:current,seen,records,strict};
+}
+const month=n=>months[n]||'Jul';
+function el(tag,s,cls){const x=document.createElement(tag);x.textContent=s;if(cls)x.className=cls;return x}
+function render(){
+ revision++;put('ai','');$('reflect').disabled=false;
+ try{localStorage.setItem('rivalmind-v1',JSON.stringify({m,i,custom,lens:$('lens').selectedIndex}))}catch{put('storage','Browser storage unavailable. Export before closing.')}
+ const mem=$('memory').checked,events=seed[i].concat(custom[i]),a=evaluate(events,m,mem),all=evaluate(events,m,true);
+ const last=a.records.at(-1),failed=a.records.find(r=>r.result==='Incorrect'),wins=a.records.filter(r=>r.result==='Confirmed').length;
+ const sales=$('lens').selectedIndex;
+ const content={
+ forecast:['Forecast','Enterprise plan by '+month(m+1)+' end?', 'Signals include '+(last?.signals||[]).map(k=>types[k][0].toLowerCase()).join(' and ')+'. A private pilot could also explain this activity.',sales?'Prepare a comparison for enterprise buyers. Verify availability before quoting a rival plan.':'Check which enterprise features customers request most. Wait for public pricing before changing plans.'],
+ delay:['Contrary evidence','No launch this month.',failed?'The prior forecast missed. Future forecasts now need two distinct signals, including a beta or pricing preview.':'The company explicitly ruled out this month. Its longer-term plans remain open.',sales?'Remove the unverified launch date from the sales brief.':'Keep the roadmap unchanged. Watch the next product update.'],
+ watch:['Monitoring','Too early to call a launch.',a.strict?'The earlier miss raised the evidence threshold. We need two signal types, including a beta or pricing preview.':'Current evidence does not justify a launch forecast.',sales?'Ask prospects what alternatives they are evaluating.':'Watch release notes and pricing. Keep current priorities.'],
+ launched:['Launch observed','Enterprise plan is live.',last?.result==='Confirmed'?'The '+month(last.issued)+' forecast was confirmed by a public announcement. Verify the plan details before responding.':'A public launch is visible. No matching prior forecast in this view.',sales?'Update the sales comparison with verified availability. Ask buyers which features matter.':'Compare the new tier with your roadmap and interview two enterprise customers.'],
+ conflict:['Review required','Sources disagree.', 'Launch and delay signals conflict. Resolve the evidence before drawing a conclusion.','Review both sources with a teammate.']
+ }[a.state];
+ $('steps').replaceChildren();months.forEach((n,j)=>{let b=el('button',n,j===m?'active':j<m?'prev':'');b.onclick=()=>{m=j;render()};$('steps').append(b)});
+ const b=el('button',m===5?'Replay ↺':'Next →','primary');b.onclick=()=>{m=(m+1)%6;render()};$('steps').append(b);
+ put('asof',company()+'   /   '+month(m)+' 2026');['status','title','reason','action'].forEach((id,j)=>put(id,content[j]));
+ if(a.state==='forecast'&&a.strict)put('reason','Two or more signals now support a forecast. Evidence includes '+last.signals.map(k=>types[k][0].toLowerCase()).join(' and ')+'. A pilot remains possible.');
+ if(!mem){put('lesson','Only this month is visible. Prior forecasts and their outcomes are excluded.')}
+ else put('lesson',failed?month(failed.issued)+' evidence led to a missed forecast. We now require two signal types within three months.':'The initial rule allows one hiring, beta or pricing signal. A confirmed miss raises the threshold.');
+ put('basis',(mem?'Cumulative memory':'Current month only')+'   ·   '+a.seen.length+(a.seen.length===1?' observation':' observations')+'   ·   '+wins+' confirmed   ·   '+a.records.filter(r=>r.result==='Incorrect').length+' incorrect');
+ $('feed').replaceChildren();for(const e of [...a.seen].reverse()){
+ const item=el('div','','ev'),summary=el('div','');summary.append(el('b',e.text),el('small',types[e.kind][0]+' · '+e.source));item.append(el('span',types[e.kind][1],'symbol'),summary,el('small',month(e.m),'date'));
+ if(custom[i].includes(e)){let x=el('button','×');x.title='Remove added signal';x.onclick=()=>{custom[i]=custom[i].filter(v=>v!==e);render()};item.append(x)}
+ $('feed').append(item)}
+ $('history').hidden=!log;$('home').hidden=log;$('journal').classList.toggle('on',log);$('watch').classList.toggle('on',!log);
+ $('history').setAttribute('aria-live','polite');put('heading',log?'Forecast log':'Strategy watch');
+ $('history').replaceChildren(el('p','Full replay through '+month(m)+' · Outcomes use only evidence available by the selected month. A missed deadline without explicit evidence stays unresolved.','muted'));
+ if(!all.records.length)$('history').append(el('section','No forecasts issued yet.'));
+ for(const r of [...all.records].reverse()){
+ const s=el('section',''),line=el('div','','row');line.append(el('h2',month(r.issued)+' → '+month(r.due)+'   /   Enterprise plan release'),el('span',r.result,'pill'));s.append(line,el('p','Based on '+r.signals.map(k=>types[k][0]).join(' + ')+'. '+({Pending:'Awaiting next month.',Confirmed:'A public launch matched the forecast.',Incorrect:'The company ruled out the launch. Two signal types are now required.',Unresolved:'No decisive evidence by the deadline.'})[r.result]));$('history').append(s)}
+ $('export').onclick=()=>{const link=el('a','');link.href=URL.createObjectURL(new Blob([JSON.stringify({company:company(),month:month(m),synthetic:true,review:log?all:a},null,2)],{type:'application/json'}));link.download=company()+'-'+month(m)+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)};
+ $('reflect').onclick=async()=>{const token=revision;$('reflect').disabled=true;put('ai','Retaining this snapshot and recalling evidence…');try{
+ const res=await fetch('/reflect',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({company:company(),month:m,events:a.seen,records:a.records})});
+ const data=await res.json();if(token===revision)put('ai',data.message);
+ }catch{if(token===revision)put('ai','Connection failed. Check the local server.')}finally{if(token===revision)$('reflect').disabled=false}};
+}
+$('watch').onclick=()=>{log=false;render()};$('journal').onclick=()=>{log=true;render()};
+$('company').onchange=()=>{i=$('company').selectedIndex;render()};
+$('memory').onchange=$('lens').onchange=render;
+$('add').onclick=()=>{put('where',company()+' · '+month(m)+' 2026');$('modal').showModal()};
+$('cancel').onclick=()=>$('modal').close();
+$('form').onsubmit=e=>{e.preventDefault();custom[i].push({m,kind:$('kind').value,text:$('note').value,source:$('src').value});$('modal').close();$('form').reset();render()};
+if(location.protocol==='http:'&&location.port==='8091')fetch('/mode').then(r=>r.json()).then(d=>{if(d.live){$('remote').hidden=false;put('mode','Hindsight · on demand')}}).catch(()=>{});
+render();
+</script></html>

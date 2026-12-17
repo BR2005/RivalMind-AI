@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+*.db
+*.db-*
+*.sqlite*
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+playwright-report/
+test-results/
+*.log
+*.tsbuildinfo
+.local/
